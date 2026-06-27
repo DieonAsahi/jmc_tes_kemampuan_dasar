@@ -3,7 +3,7 @@
 
 # visual studio code project files
 .vscode
-
+.env
 # netbeans project files
 nbproject
 

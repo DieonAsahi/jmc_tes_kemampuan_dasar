@@ -13,16 +13,10 @@ class AuthController extends Controller
     public $enableCsrfValidation = false;
 
     public function beforeAction($action)
-    {
-        if (Yii::$app->request->isOptions) {
-            Yii::$app->response->statusCode = 200;
-            Yii::$app->end();
-        }
-
-        Yii::$app->response->format = Response::FORMAT_JSON;
-
-        return parent::beforeAction($action);
-    }
+{
+    Yii::$app->response->format = Response::FORMAT_JSON;
+    return parent::beforeAction($action);
+}
 
     public function behaviors()
     {
